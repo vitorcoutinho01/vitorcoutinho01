@@ -18,8 +18,8 @@ Controle de clientes, parcelas e mensalidades do meu serviço de sites, com cobr
 `PHP` `JavaScript` `Web Push` `cron`
 
 ### 💇‍♀️ [Agenda Online para Salão](https://github.com/vitorcoutinho01/agenda-salao)
-Agendamento em 5 passos com cálculo de horários livres, capacidade simultânea, bloqueios e painel administrativo com senha.
-🔗 [Ver demonstração](https://agendamento.anvoraai.com) · `PHP` `JavaScript` `JSON`
+Site de apresentação do salão integrado a uma agenda online em 5 passos, com cálculo de horários livres, capacidade simultânea, bloqueios e painel administrativo com senha.
+🔗 [Site do salão](https://salao.anvoraai.com) · [Agenda online](https://agendamento.anvoraai.com) · `PHP` `JavaScript` `JSON`
 
 ### 🌸 Dolce Rosa Professional · catálogo e área de distribuidores
 *Projeto entregue para cliente · código privado*
