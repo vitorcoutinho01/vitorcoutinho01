@@ -33,6 +33,18 @@ Site e catálogo de uma marca de cosméticos profissionais de Campinas: **30 pro
   <img src="assets/dolce-catalogo.png" width="49%" alt="Catálogo da Dolce Rosa">
 </p>
 
+### 💎 Vertenza Semijoias · página de recrutamento de consultoras
+*Projeto entregue para cliente · código privado*
+
+Landing page de uma marca de semijoias de Taubaté para atrair revendedoras no modelo consignado. Tem vídeo de apresentação, galeria de peças em carrossel, vantagens, passo a passo de como funciona, tabela de comissões com **simulador interativo** (a consultora informa quanto vendeu e vê a faixa e a comissão estimada), níveis de carreira, cuidados com as peças e perguntas frequentes. Todos os botões levam para o WhatsApp com a mensagem pronta.
+
+🔗 [vertenzasemijoias.com.br](https://vertenzasemijoias.com.br) · `HTML` `CSS` `JavaScript`
+
+<p>
+  <img src="assets/vertenza-home.png" width="49%" alt="Página inicial da Vertenza">
+  <img src="assets/vertenza-comissoes.png" width="49%" alt="Simulador de comissões da Vertenza">
+</p>
+
 ---
 
 ## 🛠️ Conhecimentos
