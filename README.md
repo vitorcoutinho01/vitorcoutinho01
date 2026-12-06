@@ -18,7 +18,7 @@ Coelhos, raposas e plantas evoluindo por **seleção natural**, ao vivo no naveg
 
 🔗 [Ver demonstração ao vivo](https://vitorcoutinho01.github.io/biota/) · `JavaScript` `Canvas` `Testes automatizados` `GitHub Actions`
 
-<a href="https://vitorcoutinho01.github.io/biota/"><img src="assets/biota.png" width="100%" alt="Biota rodando: mapa com coelhos e raposas e gráficos de população e genes"></a>
+<a href="https://vitorcoutinho01.github.io/biota/"><img src="assets/biota.png" width="75%" alt="Biota rodando: mapa com coelhos e raposas e gráficos de população e genes"></a>
 
 ### 💰 [Painel Financeiro · Anvora AI](https://github.com/vitorcoutinho01/painel-financeiro)
 Controle de clientes, parcelas e mensalidades do meu serviço de sites, com cobrança pronta no WhatsApp e **notificações push** implementadas do zero (RFC 8291). Funciona como app no celular.
